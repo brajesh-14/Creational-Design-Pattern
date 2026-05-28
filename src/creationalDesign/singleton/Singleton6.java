@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 
 public class Singleton6 {
 

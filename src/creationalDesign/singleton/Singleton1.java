@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 
 /*
 * This is called lazy instantiation, because Object created only when needed.

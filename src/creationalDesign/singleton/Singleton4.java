@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 
 /*
 * This Is Called Double-Checked Locking, because it checks two times.

@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 
 /*
  * This is called eager instantiation, because Object created immediately(at class loading time).

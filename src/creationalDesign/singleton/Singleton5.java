@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 
 /*
 * This is Static Inner Class Singleton.

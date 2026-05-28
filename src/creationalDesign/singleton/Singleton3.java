@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 
 /*
 * This is the optimized version of lazy singleton, called Synchronized Singleton.

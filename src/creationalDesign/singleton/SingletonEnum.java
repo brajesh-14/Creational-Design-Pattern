@@ -1,4 +1,4 @@
-package creationalDesign;
+package creationalDesign.singleton;
 /*
 * This is called as Enum Singleton
 * Enum Singleton Is Best because:
