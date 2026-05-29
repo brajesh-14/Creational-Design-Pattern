@@ -1,7 +1,5 @@
 package creationalDesign.prototype;
 
-import creationalDesign.builder.Student;
-
 /*
 * This is a Shallow copy where are copying the outer structure only
 * and share the references of nested objects.
